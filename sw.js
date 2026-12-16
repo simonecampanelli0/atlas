@@ -1,5 +1,5 @@
 // ATLAS: copia sul dispositivo per l'uso senza internet
-const VERSIONE = 'atlas-7741d1a7';
+const VERSIONE = 'atlas-39e3bb5a';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'elenco.json', 'icone/icona-192.png', 'icone/icona-512.png', 'icone/icona-180.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(BASE))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('atlas-') && x !== VERSIONE && x !== 'atlas-livelli').map(x => caches.delete(x))))); self.clients.claim(); });

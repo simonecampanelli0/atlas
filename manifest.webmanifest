@@ -1,0 +1,30 @@
+{
+ "name": "ATLAS · Scultura e anatomia artistica",
+ "short_name": "ATLAS",
+ "description": "Atlante della scultura e dell'anatomia artistica: studi 3D a livelli, tavole e risorse per gli studenti.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f5f2e9",
+ "theme_color": "#294d47",
+ "lang": "it",
+ "icons": [
+  {
+   "src": "icone/icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone/icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone/icona-512-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
